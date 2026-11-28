@@ -1,0 +1,6 @@
+{
+  "name": "LifeQuest AI — Turn Your Goals Into an Adventure",
+  "description": "Transform personal, academic, career, and fitness goals into interactive adventure quests with milestones, daily missions, XP, levels, achievements, and an AI quest coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
